@@ -1,0 +1,24 @@
+{
+  "scrape_date": "2026-12-31",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "MEF estableció UIT en S/ 5,700 para el 2027 y sueldos de S/ 2,850 no pagarán Impuesto a la Renta",
+      "link": "https://diariocorreo.pe/economia/mef-establecio-uit-en-s-5700-para-el-2027-y-sueldos-de-s-2850-no-pagaran-impuesto-a-la-renta-noticia/",
+      "category": "Economía",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "SBS establece reglas para administrar aporte por consumo que complementará fondo de pensiones",
+      "link": "https://diariocorreo.pe/economia/sbs-establece-reglas-para-administrar-aporte-por-consumo-que-complementara-fondo-de-pensiones-noticia/",
+      "category": "Economía",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Junín: Intervienen a dos funcionarios de la Dirección de Agricultura por presunta coima de S/15 mil",
+      "link": "https://diariocorreo.pe/edicion/huancayo/junin-intervienen-a-dos-funcionarios-de-la-direccion-de-agricultura-por-presunta-coima-de-s15-mil-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-31"
+    }
+  ]
+}
