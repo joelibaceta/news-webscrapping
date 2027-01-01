@@ -1,0 +1,18 @@
+{
+  "scrape_date": "2027-01-01",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "El último día de gestión Concejo Municipal de Huancayo aprueba por unanimidad el Plan de Movilidad Urbana",
+      "link": "https://diariocorreo.pe/edicion/huancayo/concejo-municipal-de-huancayo-aprueba-por-unanimidad-el-pmus-noticia/",
+      "category": "Huancayo",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "“Al terrorismo le aplicaron el derecho penal; a las fuerzas del orden, la categoría de lesa humanidad”",
+      "link": "https://diariocorreo.pe/politica/al-terrorismo-le-aplicaron-el-derecho-penal-a-las-fuerzas-del-orden-lesa-humanidad-noticia/",
+      "category": "Política",
+      "date": "2027-01-01"
+    }
+  ]
+}
